@@ -1,0 +1,22 @@
+/* Pretendard(한글 본문 폰트). @import는 반드시 "tailwindcss" 위(먼저)에 둔다 — 뒤에 두면 프로덕션 빌드에서 드롭된다. */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import "tailwindcss";
+
+/* tone: 차분한 업무 — 고객사 미팅을 보고서로 정리하는 업무 도구라 차분한 남색 톤으로 잡았어요. */
+:root {
+  --bg: #F7F8FA; --surface: #FFFFFF; --ink: #141A26; --muted: #5B6475;
+  --line: #E3E7EE; --accent: #1F4FD8; --on-accent: #FFFFFF;
+  --radius: 10px;
+  --font-pretendard: "Pretendard", "Pretendard Variable", -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+}
+
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-ink: var(--ink);
+  --color-muted: var(--muted); --color-line: var(--line);
+  --color-accent: var(--accent); --color-on-accent: var(--on-accent);
+  --font-sans: var(--font-pretendard);
+  --font-mono: var(--font-geist-mono);
+}
+
+body { background: var(--bg); color: var(--ink); font-family: var(--font-pretendard); }
